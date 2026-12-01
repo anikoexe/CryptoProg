@@ -1,0 +1,3 @@
+*.o
+hash/hash_app
+cipher/cipher_app
